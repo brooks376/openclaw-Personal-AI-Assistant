@@ -1,7 +1,7 @@
 # openclaw-Personal-AI-Assistant
 Break free from cloud-dependent AI. clawbot is an open-source personal assistant that runs entirely on your infrastructure, executing real tasks while protecting your privacy. 84K+ developers trust clawbot.
 
-# openclaw.ai — Website Repository
+# [openclaw.ai](https://clawbot.ai/) — Website Repository
 
 Source for **openclaw.ai**, the marketing site for **OpenClaw**, a personal AI assistant you run on your own devices. :contentReference[oaicite:0]{index=0}
 
@@ -24,7 +24,7 @@ Typical sections/pages you’ll find here:
 
 ## Related links
 
-- Website: https://openclaw.ai/ :contentReference[oaicite:5]{index=5}
+- Website: [https://openclaw.ai/](https://clawbot.ai/) :contentReference[oaicite:5]{index=5}
 - Main product repo: https://github.com/openclaw/openclaw :contentReference[oaicite:6]{index=6}
 - Docs: https://docs.openclaw.ai :contentReference[oaicite:7]{index=7}
 
